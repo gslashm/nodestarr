@@ -43,7 +43,7 @@ const UPSTREAM: &[(&str, &str)] = &[
     ("recyclarr", "recyclarr/recyclarr"),
     ("unpackerr", "Unpackerr/unpackerr"),
     ("kometa", "Kometa-Team/Kometa"),
-    ("maintainerr", "jorenn92/Maintainerr"),
+    ("maintainerr", "Maintainerr/Maintainerr"),
     ("caddy", "caddyserver/caddy"),
     ("traefik", "traefik/traefik"),
     ("portainer", "portainer/portainer"),
